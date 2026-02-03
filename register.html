@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="stylesheet.css">
+
+</head>
+<body>
+  <div class="Login register-page">
+    <br><br>
+    <h1>Register</h1>
+    <br>
+    <form>
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter full name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter email">
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter password">
+
+      <label for="confirm">Confirm Password</label>
+      <input type="password" id="confirm" name="confirm" placeholder="Confirm password">
+
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" placeholder="Enter your age">
+
+      <label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="">Select your country</option>
+        <option>United States</option>
+        <option>Philippines</option>
+        <option>Canada</option>
+        <option>Australia</option>
+        <option>Other</option>
+      </select>
+
+      <label>Gender</label>
+      <div style="margin-top:6px; margin-bottom:6px;">
+        <label style="margin-right:12px;"><input type="radio" name="gender" value="male"> Male</label>
+        <label style="margin-right:12px;"><input type="radio" name="gender" value="female"> Female</label>
+        <label><input type="radio" name="gender" value="other"> Other</label>
+      </div>
+
+      <div style="margin-top:6px;">
+        <label><input type="checkbox" name="terms"> I agree to the Terms & Conditions</label>
+      </div>
+
+      <button type="submit" class="login">Register</button>
+
+      <h6 style="text-align:center; margin-top:10px;">Already have an account? <a href="logIn.html" class="register">Login here</a></h6>
+    </form>
+  </div>
+</body>
+</html>
